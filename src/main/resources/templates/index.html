@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Roller Speed - Inicio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div th:replace="~{fragments :: navbar}"></div>
+
+    <div class="container mt-5 text-center">
+        <div class="p-5 mb-4 bg-light rounded-3">
+            <div class="container-fluid py-5">
+                <h1 class="display-5 fw-bold">Bienvenidos a Roller Speed</h1>
+                <p class="col-md-8 fs-4 mx-auto">La mejor escuela de patinaje de Santa Marta. Formamos ganadores con trabajo duro, amor y pasión.</p>
+                <a class="btn btn-primary btn-lg" th:href="@{/servicios}" role="button">Conoce nuestros servicios</a>
+            </div>
+        </div>
+    </div>
+
+    <div th:replace="~{fragments :: scripts}"></div>
+</body>
+</html>
